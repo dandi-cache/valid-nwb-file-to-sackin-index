@@ -1,0 +1,6 @@
+2026-12-05T22:27:54Z INFO Logging to /tmp/logs/update_2026-12-05T22-27-54Z.log.
+2026-12-05T22:27:54Z INFO Update valid-nwb-file-to-sackin-index (base directory /tmp).
+2026-12-05T22:27:56Z INFO Processing 0 items (226244 already recorded).
+2026-12-05T22:27:56Z INFO Wrote 226244 records to /tmp/derivatives/valid_nwb_file_to_sackin_index.zarr (0 new, 0 failed) in 0.0 min (peak memory 216 MiB).
+2026-12-05T22:27:56Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-12-05T22:27:56Z INFO Progress: 226,174 of 226,174 candidates recorded (100.0%).
