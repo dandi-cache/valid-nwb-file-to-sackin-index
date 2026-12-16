@@ -1,0 +1,41 @@
+2026-12-16T18:16:36Z INFO Logging to /tmp/logs/update_2026-12-16T18-16-36Z.log.
+2026-12-16T18:16:36Z INFO Update valid-nwb-file-to-sackin-index (base directory /tmp).
+2026-12-16T18:16:39Z INFO Processing 35 items (242313 already recorded).
+2026-12-16T18:16:40Z INFO [1/35] 017b8ca5-3e74-4eff-aa10-d749dcd1772a: Sackin index -0.1155; 1.1 s; peak memory 216 MiB.
+2026-12-16T18:16:41Z INFO [2/35] 08138c0e-1c6f-4c05-99b7-b5b7aaa6bedc: Sackin index -0.1416; 0.8 s; peak memory 216 MiB.
+2026-12-16T18:16:41Z INFO [3/35] 09b4b49e-2bd1-4adc-9c7e-3cf3b20be8ce: Sackin index -0.1155; 0.9 s; peak memory 216 MiB.
+2026-12-16T18:33:32Z INFO [4/35] 0af432d1-954a-4280-8f97-43507042fbe1: Sackin index -0.0632; 1010.7 s; peak memory 1155 MiB.
+2026-12-16T18:33:33Z INFO [5/35] 10b45afb-f5d1-43d3-8631-c2cfa40ac202: Sackin index -0.1171; 0.8 s; peak memory 1155 MiB.
+2026-12-16T18:33:34Z INFO [6/35] 18a8a498-2ac4-453f-b90d-95b8155f906f: Sackin index -0.1427; 0.7 s; peak memory 1155 MiB.
+2026-12-16T18:33:34Z INFO [7/35] 254a2200-6714-4f64-a9f6-34be811633ac: Sackin index -0.1127; 0.8 s; peak memory 1155 MiB.
+2026-12-16T18:33:35Z INFO [8/35] 285620a7-ba96-42e7-a1d0-33447a7917fe: Sackin index -0.1184; 0.7 s; peak memory 1155 MiB.
+2026-12-16T18:33:36Z INFO [9/35] 29e03036-4e12-483e-acbe-cb38c0d03ce1: Sackin index -0.1127; 0.8 s; peak memory 1155 MiB.
+2026-12-16T18:33:37Z INFO [10/35] 48634768-0168-4b3b-b506-c77d929d9af2: Sackin index -0.1184; 0.6 s; peak memory 1155 MiB.
+2026-12-16T18:33:37Z INFO [11/35] 4cf11471-26d2-4fc2-8fe3-5a3100fc5568: Sackin index -0.1427; 0.7 s; peak memory 1155 MiB.
+2026-12-16T18:50:20Z INFO [12/35] 690e4d3b-5ac1-474a-ad47-3255a463098d: Sackin index -0.0632; 1003.0 s; peak memory 1155 MiB.
+2026-12-16T18:50:21Z INFO [13/35] 7135a711-f14a-476c-903c-c804a0898d28: Sackin index -0.1127; 0.8 s; peak memory 1155 MiB.
+2026-12-16T19:07:07Z INFO [14/35] 73aecadc-a6d4-47d2-a61d-04d3476c8a5a: Sackin index -0.0632; 1005.9 s; peak memory 1155 MiB.
+2026-12-16T19:23:58Z INFO [15/35] 7bf37696-8e3c-4069-b162-884680f11665: Sackin index -0.0632; 1010.9 s; peak memory 1155 MiB.
+2026-12-16T19:23:59Z INFO [16/35] 8a4db493-8987-4a35-9cb3-69c5c9dfe8b5: Sackin index -0.1127; 0.8 s; peak memory 1155 MiB.
+2026-12-16T19:23:59Z INFO [17/35] 9aebbf54-495c-4560-97a2-1432c88e5c9a: Sackin index -0.1216; 0.8 s; peak memory 1155 MiB.
+2026-12-16T19:24:00Z INFO [18/35] 9d9c12ed-2309-475f-b00c-140f955d20ee: Sackin index -0.1087; 0.9 s; peak memory 1155 MiB.
+2026-12-16T19:24:01Z INFO [19/35] 9ff9af1c-6040-4b3a-bff0-d8a9d71a8c28: Sackin index -0.1127; 0.8 s; peak memory 1155 MiB.
+2026-12-16T19:24:02Z INFO [20/35] a405a593-3a9c-45d4-bc5e-f0bcba26929b: Sackin index -0.1127; 0.7 s; peak memory 1155 MiB.
+2026-12-16T19:24:03Z INFO [21/35] a823e657-a832-433e-be06-04ce3d4fa5f6: Sackin index -0.1127; 0.8 s; peak memory 1155 MiB.
+2026-12-16T19:40:50Z INFO [22/35] a86f316f-3abb-415b-9e06-6077de0838e9: Sackin index -0.0632; 1007.2 s; peak memory 1155 MiB.
+2026-12-16T19:40:51Z INFO [23/35] a8b1dec5-3d7d-4b59-9f9e-df9c542ace9b: Sackin index -0.1184; 0.7 s; peak memory 1155 MiB.
+2026-12-16T19:40:51Z INFO [24/35] af23d1d6-6098-46b3-a696-efbe4fa3e0b6: Sackin index -0.1087; 0.7 s; peak memory 1155 MiB.
+2026-12-16T19:40:53Z INFO [25/35] b0f6d29d-5cb9-4318-b60c-3e7a9394331c: Sackin index -0.0999; 2.0 s; peak memory 1155 MiB.
+2026-12-16T19:40:54Z INFO [26/35] b8e44933-afe2-41a1-bfd3-47683ee80493: Sackin index -0.1427; 0.6 s; peak memory 1155 MiB.
+2026-12-16T19:40:55Z INFO [27/35] bd56c991-242e-470a-a591-ba933ba003bf: Sackin index -0.1416; 0.7 s; peak memory 1155 MiB.
+2026-12-16T19:40:56Z INFO [28/35] c6e2c04c-b9af-42df-851a-105518ae399a: Sackin index -0.1427; 0.8 s; peak memory 1155 MiB.
+2026-12-16T19:40:56Z INFO [29/35] cd69c403-1e92-4384-921a-cd876d1f8310: Sackin index -0.1427; 0.6 s; peak memory 1155 MiB.
+2026-12-16T19:40:57Z INFO [30/35] dcc78fa9-7b88-4621-a912-662f13d6b043: Sackin index -0.1427; 0.7 s; peak memory 1155 MiB.
+2026-12-16T19:40:58Z INFO [31/35] e10a8112-1ab2-40a8-a9ed-5334764e866e: Sackin index -0.1459; 0.8 s; peak memory 1155 MiB.
+2026-12-16T19:40:58Z INFO [32/35] e69182a9-fc6e-43ad-9190-91aba9de3b85: Sackin index -0.1230; 0.7 s; peak memory 1155 MiB.
+2026-12-16T19:57:43Z INFO [33/35] e86c5b6d-ed50-4550-b498-64ee91704404: Sackin index -0.0632; 1004.5 s; peak memory 1172 MiB.
+2026-12-16T20:14:25Z INFO [34/35] f73d0bb3-32c1-4de8-9339-b02c38baa303: Sackin index -0.0632; 1001.7 s; peak memory 1174 MiB.
+2026-12-16T20:14:25Z INFO [35/35] f9d98142-7687-4b00-9b14-31d87bcbd8d7: Sackin index -0.1127; 0.8 s; peak memory 1174 MiB.
+2026-12-16T20:14:26Z INFO Wrote 242348 records to /tmp/derivatives/valid_nwb_file_to_sackin_index.zarr (35 new, 0 failed) in 117.8 min (peak memory 1174 MiB).
+2026-12-16T20:14:26Z INFO Batch summary: considered=35 new=35 failed=0 left=0 stopped=none
+2026-12-16T20:14:26Z INFO Progress: 242,346 of 242,346 candidates recorded (100.0%).
