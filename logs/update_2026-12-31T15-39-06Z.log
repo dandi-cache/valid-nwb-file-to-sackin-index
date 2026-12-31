@@ -1,0 +1,20 @@
+2026-12-31T15:39:06Z INFO Logging to /tmp/logs/update_2026-12-31T15-39-06Z.log.
+2026-12-31T15:39:06Z INFO Update valid-nwb-file-to-sackin-index (base directory /tmp).
+2026-12-31T15:39:09Z INFO Processing 14 items (252955 already recorded).
+2026-12-31T15:39:10Z INFO [1/14] 0a5b3972-5eb1-4f73-a601-a97a916e13a4: Sackin index -0.1604; 0.9 s; peak memory 218 MiB.
+2026-12-31T15:39:11Z INFO [2/14] 14deac3b-1105-4bdf-858f-a8a61e3f5702: Sackin index -0.1604; 0.6 s; peak memory 218 MiB.
+2026-12-31T15:39:11Z INFO [3/14] 19c6ba09-4d46-4c4d-9719-7481cbf43d8b: Sackin index -0.1604; 0.6 s; peak memory 218 MiB.
+2026-12-31T15:39:12Z INFO [4/14] 1f44de3b-fb94-402c-b057-12cf88b0bbae: Sackin index -0.1604; 0.6 s; peak memory 218 MiB.
+2026-12-31T15:39:13Z INFO [5/14] 266eedf4-e2cc-4fa2-94f4-f41801238816: Sackin index -0.1604; 0.6 s; peak memory 218 MiB.
+2026-12-31T15:39:13Z INFO [6/14] 3be7e66a-e683-4d85-a55e-4708938889ef: Sackin index -0.1604; 0.7 s; peak memory 218 MiB.
+2026-12-31T15:39:14Z INFO [7/14] 49b8d914-17b8-4606-96a3-ab127e3ac073: Sackin index -0.1604; 0.5 s; peak memory 218 MiB.
+2026-12-31T15:39:14Z INFO [8/14] 5496ceb4-fe8c-44a4-ba45-7da31e5c4a77: Sackin index -0.1604; 0.5 s; peak memory 218 MiB.
+2026-12-31T15:39:15Z INFO [9/14] 5fe9cda6-5abe-4ae0-be30-07130079ddfb: Sackin index -0.1604; 0.6 s; peak memory 218 MiB.
+2026-12-31T15:39:15Z INFO [10/14] 69fb5bb1-a54f-468d-afd5-813d6273399d: Sackin index -0.1604; 0.4 s; peak memory 218 MiB.
+2026-12-31T15:39:16Z INFO [11/14] 7ea6b8c3-3964-422f-ba52-2a0c80702735: Sackin index -0.1604; 0.7 s; peak memory 218 MiB.
+2026-12-31T15:39:16Z INFO [12/14] 9d0df19d-0df5-4514-8cd8-77cd98f80653: Sackin index -0.1604; 0.4 s; peak memory 218 MiB.
+2026-12-31T15:39:17Z INFO [13/14] ab736883-4e5a-4b67-bfe9-d03634be191c: Sackin index -0.1604; 0.4 s; peak memory 218 MiB.
+2026-12-31T15:39:17Z INFO [14/14] e2383b96-19c5-4562-98d2-07e0bf0192fd: Sackin index -0.1604; 0.5 s; peak memory 218 MiB.
+2026-12-31T15:39:18Z INFO Wrote 252969 records to /tmp/derivatives/valid_nwb_file_to_sackin_index.zarr (14 new, 0 failed) in 0.1 min (peak memory 280 MiB).
+2026-12-31T15:39:18Z INFO Batch summary: considered=14 new=14 failed=0 left=0 stopped=none
+2026-12-31T15:39:18Z INFO Progress: 252,944 of 252,944 candidates recorded (100.0%).
